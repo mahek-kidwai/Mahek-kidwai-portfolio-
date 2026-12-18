@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahek Kidwai · Product Manager</title>
+  <meta name="description" content="Product Management portfolio of Mahek Kidwai — AI products, 0→1 delivery, BREEXI, Hippocrates, Roavios QA, DOCEC, and case studies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" data-nav="home">
+        <span class="brand-mark" id="brand-initials">MK</span>
+        <span id="brand-name">Mahek Kidwai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <button type="button" class="nav-btn is-active" data-nav="home">About</button>
+        <button type="button" class="nav-btn" data-nav="work">Projects</button>
+        <button type="button" class="nav-btn" data-nav="prototypes">Prototypes</button>
+        <button type="button" class="nav-btn" data-nav="contact">Contact</button>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Toggle theme">☀</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME / ABOUT -->
+    <section id="view-home" class="view is-active">
+      <div class="hero">
+        <div>
+          <div class="status-pill"><span class="status-dot" aria-hidden="true"></span><span id="hero-status"></span></div>
+          <h1>Building <span class="grad">AI &amp; 0→1 products</span> that actually ship.</h1>
+          <p class="hero-bio" id="hero-bio"></p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-work-btn">View Projects →</button>
+            <button type="button" class="btn btn-secondary" id="hero-contact-btn">Get in Touch</button>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="avatar-wrap">
+            <!-- Replace MK with <img src="images/headshot.jpg" alt="Mahek Kidwai"> -->
+            <div class="avatar-inner">MK</div>
+          </div>
+          <div class="profile-meta">
+            <h2 id="profile-name">Mahek Kidwai</h2>
+            <p id="profile-role"></p>
+            <p id="profile-location" style="margin-top:0.15rem;"></p>
+          </div>
+          <div class="profile-links">
+            <a class="btn btn-secondary btn-sm" id="profile-linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-secondary btn-sm" id="profile-email" href="#">Email</a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="stats-strip" id="stats-strip"></div>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Featured Work</div>
+            <h2>Top Three Projects</h2>
+            <p class="section-sub">B2B AI products at Omnibound AI and 0→1 multi-team delivery planning.</p>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="more-count-btn">View All Projects →</button>
+        </div>
+        <div class="featured-grid" id="featured-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="two-col">
+          <div class="panel">
+            <div class="eyebrow">Experience</div>
+            <h2 style="font-family:var(--font-display);margin:0 0 1.2rem;font-size:1.4rem;">Where I've Built</h2>
+            <div class="timeline" id="experience-list"></div>
+          </div>
+          <div class="panel">
+            <div class="eyebrow">Toolkit</div>
+            <h2 style="font-family:var(--font-display);margin:0 0 1.2rem;font-size:1.4rem;">Skills &amp; Methods</h2>
+            <div class="skills-stack" id="skills-list"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ALL PROJECTS -->
+    <section id="view-work" class="view">
+      <div class="section" style="padding-top:3rem;">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Complete Portfolio</div>
+            <h2>All Projects &amp; Case Studies</h2>
+            <p class="section-sub">Real PM delivery, AI products, UI redesigns, and QA audits—fully editable in <code>projects.json</code>.</p>
+          </div>
+        </div>
+        <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter projects"></div>
+        <div class="work-grid" id="work-grid"></div>
+      </div>
+    </section>
+
+    <!-- SEPARATE PROTOTYPES TAB -->
+    <section id="view-prototypes" class="view">
+      <div class="section" style="padding-top:3rem;">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Experiments &amp; Rapid Builds</div>
+            <h2>Interactive Prototypes</h2>
+            <p class="section-sub">Quick clickable experiments kept separate from my main case studies.</p>
+          </div>
+        </div>
+        <div class="proto-grid" id="proto-grid"></div>
+      </div>
+    </section>
+
+    <!-- CASE STUDY DETAIL -->
+    <section id="view-detail" class="view">
+      <button type="button" class="btn btn-secondary btn-sm back-btn" data-nav="work">← Back to Projects</button>
+      <div id="detail-content"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="view-contact" class="view">
+      <div class="contact-grid">
+        <div class="panel">
+          <div class="eyebrow">Let's Talk</div>
+          <h2 style="font-family:var(--font-display);font-size:1.95rem;margin:0 0 0.65rem;">Start a conversation.</h2>
+          <p style="color:var(--text-muted);margin:0 0 1.35rem;">Open to Product Management roles, AI product work, and 0→1 collaborations.</p>
+          <p style="font-size:0.86rem;color:var(--text-muted);margin:0 0 0.35rem;">Direct Email</p>
+          <p style="font-family:var(--font-mono);font-size:0.93rem;margin:0 0 1.15rem;" id="contact-email-display">mahek.kidwaii@gmail.com</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn">Copy Email</button>
+            <a class="btn btn-secondary btn-sm" id="contact-email-link" href="#">Email Directly</a>
+            <a class="btn btn-secondary btn-sm" id="contact-linkedin-link" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+        <form class="panel" id="contact-form">
+          <div class="form-grid">
+            <div class="field"><label for="firstName">First Name *</label><input id="firstName" name="firstName" type="text" placeholder="Priya" required></div>
+            <div class="field"><label for="lastName">Last Name *</label><input id="lastName" name="lastName" type="text" placeholder="Sharma" required></div>
+            <div class="field full"><label for="email">Email *</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+            <div class="field full"><label for="message">Message *</label><textarea id="message" name="message" rows="5" placeholder="Tell me about the role or project..." required></textarea></div>
+            <div class="field full"><button type="submit" class="btn btn-primary">Send Message →</button><div class="form-status" id="form-status" role="status"></div></div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footer-text">Mahek Kidwai · Product Manager</span>
+      <span>Hosted free on Vercel · Editable via <code>projects.json</code></span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

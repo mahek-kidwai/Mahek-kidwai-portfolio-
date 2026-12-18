@@ -1,0 +1,318 @@
+{
+  "profile": {
+    "name": "Mahek Kidwai",
+    "initials": "MK",
+    "role": "Product Manager · AI & 0→1 Systems",
+    "tagline": "Turning ambiguous ideas into structured roadmaps and shipped products.",
+    "bio": "Product Manager with 4 years of experience across AI products, zero-to-one builds, multi-team delivery planning, UI redesigns, and product QA. Previously built and scaled two founder-led ventures before leading AI product initiatives and client product delivery.",
+    "availability": "Open to AI & 0→1 Product Manager roles",
+    "location": "India · Open to Remote",
+    "email": "mahek.kidwaii@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/mahek-kidwai-046358192/",
+    "stats": [
+      {
+        "value": "4 yrs",
+        "label": "Product & Delivery Experience"
+      },
+      {
+        "value": "7",
+        "label": "Shipped Work & Case Studies"
+      },
+      {
+        "value": "₹15L+",
+        "label": "Combined Venture Revenue"
+      },
+      {
+        "value": "AI + 0→1",
+        "label": "Core Product Focus"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "period": "Jan 2026 – Present",
+      "company": "Omnibound AI",
+      "role": "Product Manager",
+      "summary": "Owned AI-driven initiatives evaluating content quality, identifying visibility gaps across AI-generated search experiences, and taking features from early concepts into usable products."
+    },
+    {
+      "period": "2022 – Dec 2025",
+      "company": "MK Consultants",
+      "role": "Founder / Product Manager",
+      "summary": "Advised founders across SaaS, tech, healthcare, fintech, and MarTech on product direction, digital strategy, branding, and hiring (~₹10 lakh yearly revenue). Also led multi-team product delivery, sprint specs, UI redesigns, and QA audits across builds including BREEXI, Hippocrates, and Roavios."
+    },
+    {
+      "period": "Early Venture",
+      "company": "Ethnic Hub",
+      "role": "Co-Founder",
+      "summary": "Co-founded and scaled an Instagram-first apparel brand to ₹5 lakh in revenue, owning sourcing, customer discovery, and growth."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Product & Delivery",
+      "items": [
+        "Product discovery",
+        "PRDs & sprint specs",
+        "Delivery roadmaps",
+        "RAID & risk management",
+        "MVP scoping",
+        "Stakeholder alignment",
+        "QA & usability audits",
+        "0→1 thinking"
+      ]
+    },
+    {
+      "group": "AI & Tech",
+      "items": [
+        "AI-assisted product design",
+        "Prompt structuring",
+        "API workflow mapping",
+        "Vibe coding",
+        "SQL (basic querying)",
+        "Low-fidelity wireframing"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Figma",
+        "Jira",
+        "Notion",
+        "Lovable",
+        "Google Docs & Sheets",
+        "Microsoft Excel & Word"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-search",
+      "featured": true,
+      "featuredLabel": "B2B AI Product",
+      "title": "AI Search Agent",
+      "category": "AI Products",
+      "company": "Omnibound AI",
+      "year": "Work Project",
+      "summary": "Product initiative helping teams spot visibility gaps across AI-generated search experiences and turn insights into clear content actions.",
+      "role": "Product Manager · Discovery, Framing & Scoping",
+      "image": "images/ai-search.jpg",
+      "visualStyle": "bars",
+      "tags": [
+        "AI Search",
+        "B2B SaaS",
+        "0→1"
+      ],
+      "liveUrl": "",
+      "problem": "Teams optimizing for traditional SEO had no clear view into how—or whether—AI-generated search experiences surfaced and evaluated their content.",
+      "approach": "Framed the core visibility dimensions, scoped the MVP workflow, and translated raw AI search signals into prioritized, understandable recommendations for marketing and content teams.",
+      "artifacts": [
+        "Problem framing & user journey mapping",
+        "MVP scoping & prioritization",
+        "Visibility evaluation workflow"
+      ],
+      "outcome": "Turned an ambiguous AI search problem into a focused, usable B2B product experience.",
+      "imageTip": "Upload a clean cropped visual to images/ai-search.png and update \"image\" above.",
+      "video": ""
+    },
+    {
+      "id": "content-audit",
+      "featured": true,
+      "featuredLabel": "AI Agent",
+      "title": "Content Audit Agent",
+      "category": "AI Products",
+      "company": "Omnibound AI",
+      "year": "Work Project",
+      "summary": "AI-powered agent that evaluates content quality at scale and translates findings into prioritized, actionable improvements.",
+      "role": "Product Manager · Workflow Design & Scoping",
+      "image": "images/content-audit.jpg",
+      "visualStyle": "bars",
+      "tags": [
+        "AI Agent",
+        "Content Intelligence",
+        "B2B"
+      ],
+      "liveUrl": "",
+      "problem": "Manual content audits are slow, inconsistent, and hard to convert into concrete edits across growing libraries.",
+      "approach": "Defined the evaluation criteria, agent flow, and real screen layouts to move teams from raw page input to structured quality guidance.",
+      "artifacts": [
+        "Audit problem statement & objectives",
+        "Core product workflow & real screen walkthrough"
+      ],
+      "outcome": "Streamlined content quality evaluation into a repeatable, AI-assisted product flow.",
+      "imageTip": "Upload a cropped screen (with client data blurred) to images/content-audit.png.",
+      "video": ""
+    },
+    {
+      "id": "breexi",
+      "featured": true,
+      "featuredLabel": "0→1 Delivery & Planning",
+      "title": "BREEXI — P2P Delivery Platform",
+      "category": "Delivery & Strategy",
+      "company": "MK Consultants",
+      "year": "Multi-Team Roadmap",
+      "summary": "End-to-end product delivery planning for a UAE-first peer-to-peer delivery marketplace—covering dual-timeline execution plans, sprint specs, API mapping, risk logs, and stakeholder communication.",
+      "role": "Product Manager · Roadmapping, Sprint Specs & Alignment",
+      "image": "images/breexi.jpg",
+      "visualStyle": "flow",
+      "tags": [
+        "Marketplace",
+        "Execution Plan",
+        "Risk Log"
+      ],
+      "liveUrl": "",
+      "problem": "A complex two-sided marketplace (Requesters and traveller Pickers) needed a realistic build plan across backend, mobile, admin, design, and QA—while facing aggressive timeline targets and critical payment-eligibility dependencies.",
+      "approach": "Built a consolidated project timeline spanning 8 design batches and 9 parallel engineering tracks. Created both a 16-week engineering execution plan and a 10–11 week accelerated release plan with explicit Definition of Done gates, authored weekly Requester/Picker implementation specs (MOB-002 / REQ-001, MOB-003 / PCK-001), mapped delivery/dispute state transitions, and led client and design alignment walkthroughs.",
+      "artifacts": [
+        "Consolidated Master Timeline (8 design batches, 9 dev tracks, RAID log)",
+        "16-Week Engineering Plan & 10–11 Week Accelerated Release Plan",
+        "Weekly Requester & Picker Implementation Specs with acceptance criteria",
+        "Delivery & Dispute status workflow wireframe",
+        "Client & design team alignment sessions (keep recordings private when sharing)"
+      ],
+      "outcome": "Flagged critical launch blockers early—including UAE payout provider eligibility and API-to-story verification—keeping engineering, design, and client expectations aligned under strict quality gates.",
+      "imageTip": "To add an image: upload a cropped wireframe or sanitized timeline screenshot to images/breexi.png and set \"image\": \"images/breexi.png\".",
+      "video": ""
+    },
+    {
+      "id": "docec",
+      "featured": false,
+      "featuredLabel": "Independent AI Build",
+      "title": "DOCEC",
+      "category": "AI Products",
+      "company": "Personal Project",
+      "year": "Live AI Agent",
+      "summary": "Two-layer AI business intelligence agent that separates public market signals from founder context to surface misalignments, strengths, and uncertainty.",
+      "role": "PM & Builder · PRD, Prompt Logic & Build",
+      "image": "images/docec.jpg",
+      "visualStyle": "split",
+      "tags": [
+        "AI Agent",
+        "PRD",
+        "0→1 Build"
+      ],
+      "liveUrl": "https://docec.lovable.app/",
+      "problem": "Founders often get generic audits that blend unverified public assumptions with private business reality—hiding what actually needs action.",
+      "approach": "Architected a dual-layer audit separating public market signals from founder-provided context, authored the full PRD emphasizing explanation over raw metrics, and shipped a live testable AI agent.",
+      "artifacts": [
+        "Complete Product Requirements Document (PRD)",
+        "Two-layer audit structure & prompt logic",
+        "Live deployed AI agent"
+      ],
+      "outcome": "Shipped a working AI product end-to-end—bridging discovery, specification, and launch.",
+      "imageTip": "Upload your DOCEC banner to images/docec.png and set \"image\": \"images/docec.png\".",
+      "video": ""
+    },
+    {
+      "id": "paypal-escrow",
+      "featured": false,
+      "featuredLabel": "Product Case Study",
+      "title": "PayPal Escrow",
+      "category": "Case Studies",
+      "company": "Concept Study",
+      "year": "Fintech Strategy",
+      "summary": "Concept exploring how PayPal could introduce escrow-based freelance payments to boost trust in cross-border work without becoming a marketplace.",
+      "role": "Product Strategist · Framing, User Flow & Scope",
+      "image": "images/paypal-escrow.jpg",
+      "visualStyle": "mock",
+      "tags": [
+        "Fintech",
+        "Trust & Safety",
+        "Strategy"
+      ],
+      "liveUrl": "",
+      "problem": "Cross-border freelancers and clients face payment risk, yet traditional platforms often rely on post-friction dispute resolution rather than preventive trust.",
+      "approach": "Mapped milestone-based escrow release inside PayPal's existing rails while drawing clear product boundaries so it stays a payment utility rather than a full freelance marketplace.",
+      "artifacts": [
+        "Cross-border trust problem analysis",
+        "Escrow milestone & release flow",
+        "Scope boundary rationale"
+      ],
+      "outcome": "Showcased structured fintech reasoning, risk mitigation, and disciplined scope control.",
+      "imageTip": "Create a clean mockup in Figma/Canva (no browser URL bar), upload to images/paypal-escrow.png, and set \"image\" above.",
+      "video": ""
+    },
+    {
+      "id": "hippocrates",
+      "featured": false,
+      "featuredLabel": "UI/UX Redesign",
+      "title": "Hippocrates — Gynae Clinic App",
+      "category": "UI/UX & Product",
+      "company": "MK Consultants",
+      "year": "UI Redesign Audit",
+      "summary": "Before-and-after UI redesign and usability improvements for a gynecology clinic app, making patient and clinic workflows clearer and calmer.",
+      "role": "Product Review & UI Redesign Comparison",
+      "image": "images/hippocrates.jpg",
+      "visualStyle": "split",
+      "tags": [
+        "HealthTech",
+        "UI Redesign",
+        "UX Audit"
+      ],
+      "liveUrl": "",
+      "problem": "The existing clinic app interface had visual friction and clarity issues that slowed down everyday patient and staff interactions.",
+      "approach": "Audited each existing screen side-by-side against updated UI concepts—documenting current vs. updated layouts to give stakeholders and designers a clear visual rationale for every change.",
+      "artifacts": [
+        "Side-by-side Before vs. After UI comparison deck (PDF)",
+        "Screen-level usability and layout improvement notes"
+      ],
+      "outcome": "Delivered an actionable, visually documented UI upgrade roadmap ready for engineering handoff.",
+      "imageTip": "Export 1–2 crisp side-by-side pages from ui updated hipocrat.pdf to images/hippocrates.png.",
+      "video": ""
+    },
+    {
+      "id": "roavios",
+      "featured": false,
+      "featuredLabel": "QA & Usability",
+      "title": "Roavios — Travel & Hotel Platform",
+      "category": "QA & Testing",
+      "company": "MK Consultants",
+      "year": "QA & UX Audit",
+      "summary": "End-to-end functional QA and usability audit catching 13 concrete bugs across hotel onboarding, search relevance, sorting logic, CSV export, and multi-room booking.",
+      "role": "Product QA & Usability Tester",
+      "image": "images/roavios.jpg",
+      "visualStyle": "grid",
+      "tags": [
+        "QA Audit",
+        "Travel Tech",
+        "Bug Triage"
+      ],
+      "liveUrl": "",
+      "problem": "Core booking and hotel-partner flows contained functional bugs, misleading states, and search/sort inaccuracies that broke user trust prior to release.",
+      "approach": "Ran structured manual QA across both hotel partner and traveler journeys, capturing annotated evidence for 13 issues—including onboarding copy ('Welcome back' shown on first signup), stale completion indicators, broken request-to-detail context, irrelevant search rankings, inverted low-to-high price sorting, non-working CSV downloads, city-state autocomplete gaps, and room-count filtering limits (5-room cap & zero-result 2-room searches).",
+      "artifacts": [
+        "13-item annotated QA & UX defect report (Roavios)",
+        "Onboarding, state persistence, search/sort & booking edge-case logs"
+      ],
+      "outcome": "Gave developers a clear, prioritized defect list with real screenshots to resolve critical UX and booking blockers before wider rollout.",
+      "imageTip": "Export a clean annotated issue screenshot to images/roavios.png and set \"image\" above.",
+      "video": ""
+    }
+  ],
+  "prototypes": [
+    {
+      "title": "Omni Spark Nav",
+      "description": "Interactive navigation and flow exploration prototype built to test product orientation visually.",
+      "url": "https://omni-spark-nav.lovable.app",
+      "tag": "Navigation Flow"
+    },
+    {
+      "title": "Pressure Test v1a",
+      "description": "Early validation prototype built to stress-test core product assumptions before full engineering.",
+      "url": "https://preesurtesv1a.lovable.app",
+      "tag": "Validation v1a"
+    },
+    {
+      "title": "Pressure Test v1b",
+      "description": "Second iteration incorporating flow clarity and structural refinements learned from v1a.",
+      "url": "https://pressuretestv1b.lovable.app",
+      "tag": "Iteration v1b"
+    },
+    {
+      "title": "AI Search Prompts Explorer",
+      "description": "Lightweight prototype demonstrating how AI-generated search prompts surface visibility insights.",
+      "url": "https://aisearchaigeneratedprompts.lovable.app",
+      "tag": "AI Search"
+    }
+  ]
+}
